@@ -54,7 +54,7 @@
    "manifest_sha256": "6d143513054e1ef96e1fb362dab63ad05414a34f81c1eba52e290558f23d1112"
   },
   "release": {
-   "generated_at": "2026-12-31T16:27:54Z",
+   "generated_at": "2027-01-01T16:24:27Z",
    "valuation_date": "2026-12-30",
    "engine_commit": "9394c7210a3a4c3f1efc125c1f9cc3c424b3f35e",
    "fast": false
@@ -76,7 +76,7 @@
    }
   ],
   "report": {
-   "state": "current",
+   "state": "closing_due",
    "next": {
     "date": "2027-02-17",
     "title": "Финансовые результаты за 4 кв. и 2026 г. с отчётностью",
@@ -93,7 +93,7 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-31T16:27:54Z",
+  "generated_at": "2027-01-01T16:24:27Z",
   "valuation_date": "2026-12-30",
   "facts_date": "2026-06-30",
   "book_version": "1.4",
@@ -113,10 +113,10 @@
   "worlds_version": "1.7",
   "fast": false,
   "draws": 2000,
-  "payload_sha256": "98e9914ec93e4b39a37b871d55e6e119563c0554a70b3f52d69d0c5817c1a6cf",
-  "bytes": 137041,
-  "previous_sha256": "34e82dd04317ab46908811496ff2d7766c91c4d35b9bb54108950e55d65a477f",
-  "published_at": "2026-12-31T16:27:54+00:00"
+  "payload_sha256": "5b2f2a7ae41028175c310d16c03cf3aac40fa9f9aa3fdc09f740acea5e2d7f37",
+  "bytes": 137045,
+  "previous_sha256": "98e9914ec93e4b39a37b871d55e6e119563c0554a70b3f52d69d0c5817c1a6cf",
+  "published_at": "2027-01-01T16:24:27+00:00"
  },
  "market": {
   "price": 3155.0,
@@ -10133,14 +10133,14 @@
    "since": null
   },
   "valuation_date": "2026-12-30",
-  "fetched_at": "2026-12-31T15:55:23+00:00",
+  "fetched_at": "2027-01-01T15:55:33+00:00",
   "errors": {},
   "degraded": false
  },
  "changes": {
   "vs_previous": {
-   "previous_sha": "34e82dd04317ab46908811496ff2d7766c91c4d35b9bb54108950e55d65a477f",
-   "previous_generated_at": "2026-12-30T16:28:05Z",
+   "previous_sha": "98e9914ec93e4b39a37b871d55e6e119563c0554a70b3f52d69d0c5817c1a6cf",
+   "previous_generated_at": "2026-12-31T16:27:54Z",
    "rows": [
     {
      "component": "residual",
